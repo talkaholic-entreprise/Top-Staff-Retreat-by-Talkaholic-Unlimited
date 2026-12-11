@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Top Staff Retreat">
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="#07152c"/>
+  <path d="M9 19h23v6h-8v22h-7V25H9z" fill="#fff"/>
+  <path d="M50 23c-2-2-4-3-7-3-5 0-8 3-8 7 0 9 14 5 14 12 0 3-2 5-6 5-3 0-6-1-8-3" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="54" cy="51" r="4.5" fill="#ef6576"/>
+</svg>
